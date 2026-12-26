@@ -20,7 +20,7 @@ mkdocs==1.5.2
 mkdocs-material==9.3.1
 pymdown-extensions==10.3
 mypy==1.5.1
-pytest==7.4.2
+pytest==9.0.3
 pytest-django==4.5.2
 pytest-cov
 ruff==0.0.289
